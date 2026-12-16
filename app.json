@@ -6,6 +6,12 @@
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
+    "scheme": "farmtalk",
+    "plugins": [
+      "expo-image",
+      "expo-video",
+      "expo-router"
+    ],
     "ios": {
       "supportsTablet": true
     },
@@ -16,10 +22,23 @@
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "windowSoftInputMode": "adjustPan",
+      "package": "com.farmtalk.app"
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "b186e9be-6062-4bae-bb6c-7cf432007ef9"
+      }
+    },
+    "owner": "josemkonda"
   }
 }

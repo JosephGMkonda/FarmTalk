@@ -1,0 +1,30 @@
+{
+  "build": {
+    "preview": {
+      "distribution": "internal",
+      "android": {
+        "buildType": "apk"
+      },
+      "env": {
+        "EXPO_PUBLIC_API_URL": "https://web-production-f7e31bff.up.railway.app/api",
+        "EXPO_PUBLIC_API_URL_FALLBACK": "https://agriconnectapi-ealm.onrender.com/api",
+        "EXPO_PUBLIC_SUPABASE_URL": "https://ygbnhsawqxuqhlzsqncw.supabase.co",
+        "EXPO_PUBLIC_SUPABASE_ANON_KEY": "sb_publishable_ge27_h0WP0uM9WWrllf_IQ__WiR72Lq"
+      }
+    },
+    "production": {
+      "android": {
+        "buildType": "app-bundle"
+      },
+      "env": {
+        "EXPO_PUBLIC_API_URL": "https://web-production-f7e31bff.up.railway.app/api",
+        "EXPO_PUBLIC_API_URL_FALLBACK": "https://agriconnectapi-ealm.onrender.com/api",
+        "EXPO_PUBLIC_SUPABASE_URL": "https://ygbnhsawqxuqhlzsqncw.supabase.co",
+        "EXPO_PUBLIC_SUPABASE_ANON_KEY": "sb_publishable_ge27_h0WP0uM9WWrllf_IQ__WiR72Lq"
+      }
+    }
+  },
+  "submit": {
+    "production": {}
+  }
+}
